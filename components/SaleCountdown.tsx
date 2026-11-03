@@ -45,7 +45,7 @@ export function SaleCountdown() {
           </div>
         ))}
       </div>
-      <p className="mt-3 text-center text-lg font-bold text-white sm:text-xl">Early Black Friday Sale</p>
+      <p className="mt-3 text-center text-lg font-bold text-white sm:text-xl">Black Friday is live now!</p>
     </section>
   );
 }
