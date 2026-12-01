@@ -143,7 +143,7 @@ export function getStructuredData() {
           "@type": "Offer",
           areaServed: "US",
           itemCondition: "https://schema.org/NewCondition",
-          price: "3500",
+          price: "4500",
           priceCurrency: "USD",
           seller: {
             "@id": organizationId,
@@ -154,7 +154,7 @@ export function getStructuredData() {
           "@type": "Offer",
           areaServed: "CA",
           itemCondition: "https://schema.org/NewCondition",
-          price: "4200",
+          price: "4700",
           priceCurrency: "CAD",
           seller: {
             "@id": organizationId,
